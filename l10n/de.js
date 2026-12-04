@@ -28,7 +28,7 @@ OC.L10N.register(
     "See the {aStart}Personal settings{aEnd} to view instructions on how to set up your currencies." : "Anweisungen zum Einrichten deiner Währungen findest du in den {aStart}persönlichen Einstellungen{aEnd}.",
     "Fetch Rates Now" : "Kurse jetzt abrufen",
     "Rates last fetched:" : "Kurse zuletzt abgerufen am:",
-    "Loading…" : "Lade …",
+    "Loading…" : "Lade …",
     "Never" : "Niemals",
     "Save" : "Speichern",
     "History Retention (days)" : "Verlauf behalten (Tage)",
