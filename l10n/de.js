@@ -16,7 +16,7 @@ OC.L10N.register(
     "Symbol (optional)" : "Symbol (optional)",
     "e.g., ₿" : "z. B. ₿",
     "API Endpoint" : "API-Endpunkt",
-    "e.g., https://api.example.com/rates/{base}" : "z. B. https://api.beispiel.de/rates/{base}",
+    "e.g., https://api.example.com/rates/{base}" : "z. B. https://api.example.org/rates/{base}",
     "API Key (optional)" : "API-Schlüssel (optional)",
     "Leave empty if not required" : "Leer lassen, falls nicht erforderlich",
     "JSON Path" : "JSON-Pfad",
