@@ -1,6 +1,7 @@
 OC.L10N.register(
     "autocurrency",
     {
+    "_Every %n hour_::_Every %n hours_" : ["Orduro","%n ordutik behin"],
     "Information" : "Informazioa",
     "Loading…" : "Kargatzen…",
     "Never" : "Inoiz ez",
