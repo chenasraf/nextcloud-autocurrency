@@ -4,6 +4,7 @@ OC.L10N.register(
     "Loading…" : "Laai…",
     "Save" : "Stoor",
     "Search" : "Soek",
+    "Name" : "Naam",
     "From" : "Van",
     "To" : "Aan",
     "Time" : "Tyd",

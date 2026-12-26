@@ -5,6 +5,7 @@ OC.L10N.register(
     "Never" : "Nunquam",
     "Save" : "Salveguardar",
     "Search" : "Cercar",
+    "Name" : "Nomine",
     "Time" : "Tempore"
 },
 "nplurals=2; plural=(n != 1);");

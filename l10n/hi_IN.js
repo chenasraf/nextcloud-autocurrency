@@ -4,6 +4,7 @@ OC.L10N.register(
     "Never" : "कभी नहीं",
     "Save" : "Save",
     "Search" : "खोजें",
-    "Name" : "नाम"
+    "Name" : "नाम",
+    "Time" : "समय"
 },
 "nplurals=2; plural=(n != 1);");

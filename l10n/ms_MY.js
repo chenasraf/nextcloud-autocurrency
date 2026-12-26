@@ -4,6 +4,7 @@ OC.L10N.register(
     "Never" : "Tidak pernah",
     "Save" : "Simpan",
     "Search" : "Search",
-    "Name" : "Nama"
+    "Name" : "Nama",
+    "Time" : "Masa"
 },
 "nplurals=1; plural=0;");
