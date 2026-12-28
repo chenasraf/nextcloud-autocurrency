@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.9.2](https://github.com/chenasraf/nextcloud-autocurrency/compare/v1.9.1...v1.9.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **app:** pages will now load faster in the browser ([52d1afe](https://github.com/chenasraf/nextcloud-autocurrency/commit/52d1afec69b876964b4f3ac69281f6f84b3763ee))
+* **l10n:** Update translations from Transifex ([e55a79c](https://github.com/chenasraf/nextcloud-autocurrency/commit/e55a79cdffbe61a4028afe0926fc8953edec296d))
+* **l10n:** Update translations from Transifex ([2f5918f](https://github.com/chenasraf/nextcloud-autocurrency/commit/2f5918f47f1403476f4f6fc0a491f44e271c50e7))
+* **l10n:** Update translations from Transifex ([97e374d](https://github.com/chenasraf/nextcloud-autocurrency/commit/97e374d90aa7c57b77dfe3b8b1db94d1c8b06c90))
+* **l10n:** Update translations from Transifex ([16aef5e](https://github.com/chenasraf/nextcloud-autocurrency/commit/16aef5e63915d98282890a7ae30abafd2c666fd6))
+* **l10n:** Update translations from Transifex ([8b51859](https://github.com/chenasraf/nextcloud-autocurrency/commit/8b51859ddb19a8f4069b721c2dd78e4f38f3143c))
+* **l10n:** Update translations from Transifex ([10f45cd](https://github.com/chenasraf/nextcloud-autocurrency/commit/10f45cd91b04fef2198974219b78a15aa5692ed5))
+* **l10n:** Update translations from Transifex ([843cd12](https://github.com/chenasraf/nextcloud-autocurrency/commit/843cd12ef72ab37ec87c9fc3ad9f47118266b2f7))
+* **l10n:** Update translations from Transifex ([86608f1](https://github.com/chenasraf/nextcloud-autocurrency/commit/86608f13dbd47e357e772b4a02d7f3a2958c5875))
+* **l10n:** Update translations from Transifex ([05908a4](https://github.com/chenasraf/nextcloud-autocurrency/commit/05908a49e11649122ae89af6a3af99fb91469e0d))
+* **l10n:** Update translations from Transifex ([d52b930](https://github.com/chenasraf/nextcloud-autocurrency/commit/d52b930a20ba57abade6793223a4fab178581045))
+* **l10n:** Update translations from Transifex ([2c99091](https://github.com/chenasraf/nextcloud-autocurrency/commit/2c990916ddc2d4bfd4664921fa3986116427fc49))
+* **l10n:** Update translations from Transifex ([75cf38e](https://github.com/chenasraf/nextcloud-autocurrency/commit/75cf38e6b19ecefa2727be9ed16f523bc3bd292a))
+
 ## [1.9.1](https://github.com/chenasraf/nextcloud-autocurrency/compare/v1.9.0...v1.9.1) (2026-11-01)
 
 
