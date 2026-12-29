@@ -37,7 +37,7 @@ OC.L10N.register(
     "Currency names must contain {bStart}at least one of{bEnd}:" : "Valutans namn måste innehålla {bStart}minst ett av följande{bEnd}:",
     "The currency symbol - e.g. {cStart}${cEnd}, {cStart}€{cEnd}, {cStart}£{cEnd}" : "Valutasymbolen – t.ex. {cStart}${cEnd}, {cStart}€{cEnd}, {cStart}£{cEnd}",
     "The currency code - e.g. {cStart}USD{cEnd}, {cStart}EUR{cEnd}, {cStart}GBP{cEnd} (case-insensitive)" : "Valutakoden – t.ex. {cStart}USD{cEnd}, {cStart}EUR{cEnd}, {cStart}GBP{cEnd} (oavsett stora och små bokstäver)",
-    "The naming rules apply for both main &amp; additional currencies." : "Namngivningsreglerna gäller både huvudvalutan och tilläggsvalutor.",
+    "The naming rules apply for both main &amp; additional currencies." : "Namngivningsreglerna gäller både huvudvalutan och tilläggsvalutorna.",
     "Example names:" : "Exempel på namn:",
     "Supported currencies" : "Valutor som stöds",
     "Supported fiat currencies ({count}):" : "Fiatvalutor som stöds ({count}):",
