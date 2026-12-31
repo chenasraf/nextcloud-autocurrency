@@ -53,7 +53,7 @@ OC.L10N.register(
     "Currency" : "Valuta",
     "From" : "Från",
     "To" : "Till",
-    "Flip conversion" : "Vänd på omräkningen",
+    "Flip conversion" : "Vänd på växlingsriktningen",
     "Time" : "Tid",
     "-" : "-",
     "Rate ({dir})" : "Kurs ({dir})",
